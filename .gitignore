@@ -2,7 +2,8 @@
 deepseek_env/
 venv/
 
-# Python 缓存文件
+# 模型缓存文件
+model_cache/
 __pycache__/
 *.pyc
 *.pyo
@@ -18,7 +19,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# 临时文件
+# 环境变量文件
 .env
-*.tmp
-*.bak
